@@ -35,7 +35,7 @@ deb: deb_server all
 
 deb_server:
 	mkdir -p MyRPC_server_$(version)-$(revision)_$(architecture)/DEBIAN
-	printf "Package: myRPC-server\nVersion: $(version)\nArchitecture: $(architecture)\nDepends: libmysyslog\nMaintainer: DarthNik\nDescription: Server for remote command execution via myRPC\n" \
+	printf "Package: myRPC-server\nVersion: $(version)\nArchitecture: $(architecture)\nDepends: libmysyslog\nMaintainer: pipsia\nDescription: Server for remote command execution via myRPC\n" \
 		> MyRPC_server_$(version)-$(revision)_$(architecture)/DEBIAN/control
 
 	mkdir -p MyRPC_server_$(version)-$(revision)_$(architecture)/usr/local/bin

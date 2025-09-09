@@ -31,7 +31,7 @@ deb: deb_client all
 
 deb_client:
 	mkdir -p MyRPC_client_$(version)-$(revision)_$(architecture)/DEBIAN  
-	printf "Package: myRPC-client\nVersion: $(version)\nArchitecture: $(architecture)\nDepends: libmysyslog\nMaintainer: DarthNik\nDescription: Client for remote command execution via myRPC\n" \
+	printf "Package: myRPC-client\nVersion: $(version)\nArchitecture: $(architecture)\nDepends: libmysyslog\nMaintainer: pipsia\nDescription: Client for remote command execution via myRPC\n" \
 		> MyRPC_client_$(version)-$(revision)_$(architecture)/DEBIAN/control
 	mkdir -p MyRPC_client_$(version)-$(revision)_$(architecture)/usr/local/bin  
 	cp $(BIN) MyRPC_client_$(version)-$(revision)_$(architecture)/usr/local/bin  
